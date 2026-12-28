@@ -21,7 +21,7 @@ export const portfolioData = {
     bio: 'I am an enthusiastic MERN Stack Developer passionate about creating modern, responsive and user-friendly web applications.',
     availability: 'Open to Software Developer & MERN Opportunities',
     profileImage: '/profile.png',
-    resumeUrl: '/resume.pdf',
+    resumeUrl: `${import.meta.env.BASE_URL}resume.pdf`,
     resumeFileName: 'S_Mahalakshmi_Resume.pdf',
     location: 'Karaikudi, Tamil Nadu, India',
     email: '2003mahasri@gmail.com',

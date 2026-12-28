@@ -17,7 +17,7 @@ export default function Hero({ personal }) {
       const response = await fetch(personal.resumeUrl, { method: 'HEAD' });
       const contentType = response.headers.get('content-type') || '';
 
-      if (response.ok && contentType.includes('pdf')) {
+      if (response.ok && (!contentType || contentType.includes('pdf') || contentType.includes('octet-stream'))) {
         const link = document.createElement('a');
         link.href = personal.resumeUrl;
         link.download = personal.resumeFileName || 'resume.pdf';
